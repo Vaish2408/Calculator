@@ -1,2 +1,11 @@
-# Calculator
-Calculator Application – A simple and stylish calculator built with HTML, CSS, and JavaScript. It performs basic arithmetic operations (addition, subtraction, multiplication, division, percentage) with a clean UI. Includes AC (clear), DEL (delete), and equals (=) functionality for smooth calculations.
+# 🧮 Calculator Application
+
+A simple and elegant **calculator app** built with **HTML, CSS, and JavaScript** that performs basic arithmetic operations with a user-friendly interface.
+
+## 🚀 Features
+- ➕ Addition, ➖ Subtraction, ✖️ Multiplication, ➗ Division, and % Percentage  
+- 🧹 **AC** button to clear input  
+- ❌ **DEL** button to delete last entry  
+- ✅ Responsive and clean UI with modern design  
+
+
